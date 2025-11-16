@@ -1,0 +1,28 @@
+{% extends "userhome.html" %}
+{% block content %}
+<form name="form1" method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    <div align="center">
+        <h5 style="color:white;">ADD COMPANY </h5> <br>
+        
+        <table class="table"  style="color:white;" border="0" width="300" height="125">
+            <tr>
+                <td>Company Name</td><td><input type="text" name="t1" id=""></td>
+            </tr>
+          
+            <tr>
+                <td>Symbol</td><td><input type="text" name="t2" id=""></td>
+            </tr>
+            <tr>
+                <td>Image</td><td><input type="file" name="img" id=""></td>
+            </tr>
+            <tr>
+                <td>
+                    <input type="submit"style="width: 100px;background-color: violet" name="b1" value="Submit">
+                </td>
+            </tr>
+           
+        </table>
+    </div>
+</form>
+{% endblock %}

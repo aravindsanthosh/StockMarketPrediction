@@ -1,0 +1,27 @@
+{% extends "userhome.html" %}
+{% block content %}
+
+<form action="" method="post" style="margin-top: -450px;">
+    {% csrf_token %}
+
+<h5 align="center"style="color:white;">PROFILE</h5>    
+<table align="center" style="color:white;" >
+    <tr style="margin-bottom: 10px;">
+        <th>Username</th>
+        <td><input  style="padding: 10px;"type="text" name="t1" value="{{data.0}}" ></td>
+    </tr>
+    <tr style="margin-bottom: 10px;">
+        <th>Email</th>
+        <td><input type="text" style="padding: 10px;" name="t2" value="{{data.1}}" ></td>
+    </tr>
+    <tr style="margin-bottom: 10px;">
+        <th>Password</th>
+        <td><input type="text" style="padding: 10px;" name="t3" value="{{data.2}}" ></td>
+    </tr>
+    <tr style="margin: 10px;">
+        <th></th>
+        <td align="center"><input style="padding: 10px; width:100px; background-color: steelblue; color:white; font-weight: bolder;letter-spacing: 1px" type="Submit"style="width: 100px;background-color: violet" name="b1" value="Update"></td>
+    </tr>
+</table>
+</form>
+{% endblock %}
